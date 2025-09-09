@@ -1,0 +1,9 @@
+services:
+  - type: static
+    name: ramesht-bhatt-portfolio
+    buildCommand: echo "Static site - no build needed"
+    staticPublishPath: .
+    redirects:
+      - from: /*
+        to: /index.html
+        type: rewrite
